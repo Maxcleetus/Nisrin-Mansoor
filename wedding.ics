@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nisrin and Mansoor//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nisrin-mansoor-nikah-20270110
+DTSTAMP:20261226T000000Z
+DTSTART:20270110T053000Z
+SUMMARY:Nisrin & Mansoor – Nikah
+LOCATION:പ്രാണിയാട് ജുമുഅ മസ്ജി
+ ദ്\, കൂളിമുട്ടം
+DESCRIPTION:നിക്കാഹ് 11:00 AM\, പ്രാണിയാ
+ ട് ജുമുഅ മസ്ജിദ്\, കൂളിമുട്
+ ടം\nRAK Plaza\, പുന്നക്ക ബസാർ
+END:VEVENT
+END:VCALENDAR

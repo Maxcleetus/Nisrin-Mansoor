@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nisrin & Mansoor | Wedding Invitation</title>
+<meta name="description" content="With joy, we invite you and your family to the nikah of Nisrin & Mansoor on Sunday, 10 January 2027.">
+<meta name="theme-color" content="#FDF3E7">
+<!-- AFTER HOSTING: WhatsApp needs the full address in og:image,
+     e.g. https://your-site.com/assets/preview.jpg -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nisrin & Mansoor | Wedding Invitation">
+<meta property="og:description" content="Sunday, 10 January 2027. Tap to open the invitation.">
+<meta property="og:image" content="assets/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/couple.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/cormorant.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/alexbrush.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js','closed')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="nm" viewBox="0 0 120 136">
+    <g fill="none" stroke="#B98B3E" stroke-linejoin="round">
+      <path d="M60 4 112 31V102L60 132 8 104V33Z" stroke-width="1.4"/>
+      <path d="M57 9 107 28 113 99 63 127 13 107 7 36Z" stroke-width=".8"/>
+    </g>
+    <text x="58" y="81" text-anchor="middle" style="font-family:'Alex Brush',cursive" font-size="40" fill="#6B1F2A">NM</text>
+  </symbol>
+</svg>
+
+<!-- 1. OPENING SCREEN -->
+<section id="cover" lang="en" aria-label="Wedding invitation cover">
+  <img class="rose tl" src="assets/rose-tl.webp" alt="" width="660" height="724">
+  <img class="rose tr" src="assets/rose-tr.webp" alt="" width="670" height="724">
+  <div class="cover-in">
+    <svg class="nm" role="img" aria-label="N M"><use href="#nm"/></svg>
+    <div class="couple"><img src="assets/couple.webp" width="1080" height="1350" alt="Illustration of the bride in a red and gold lehenga and the groom in a cream sherwani"></div>
+    <div class="cover-text">
+      <h1>Nisrin <i>&amp;</i> Mansoor</h1>
+      <p>10 January 2027</p>
+      <button id="open" class="btn" type="button">Open Invitation</button>
+    </div>
+  </div>
+</section>
+
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<main id="main" tabindex="-1">
+
+  <!-- 3. INVITATION -->
+  <section class="invite">
+    <img class="rose tl" src="assets/rose-tl.webp" alt="" width="660" height="724">
+    <img class="rose tr" src="assets/rose-tr.webp" alt="" width="670" height="724">
+    <div class="wrap">
+      <svg class="nm r" aria-hidden="true"><use href="#nm"/></svg>
+      <p class="salam r">അസ്സലാമു അലൈകും</p>
+      <p class="r">പ്രിയരെ..<br>അല്ലാഹുവിന്റെ അനുഗ്രഹത്താൽ<br>ഞങ്ങളുടെ മകൾ</p>
+      <h2 class="name r">നിസ്‌രിൻ ഫർഹത്ത്</h2>
+      <p class="r">വിവാഹിതയാവുകയാണ്. <span class="nb">(ഇൻശാ അല്ലാഹ്)</span></p>
+      <div class="rule r" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21C2 14 2 5 8 4c2.500 0 4 2 4 3.500C12 6 13.500 4 16 4c6 1 6 10-4 17z"/></svg></div>
+      <h2 class="name r"><small>വരൻ :</small> മൻസൂർ മുഹമ്മദ്</h2>
+      <p class="r">S/O Mr. മുഹമ്മദ് &amp; Mrs. ഫാരിദ മുഹമ്മദ്<br>ചെത്തിപാടത്ത് ഹൗസ്, <span class="nb">പി. ഒ. എറിയാട്</span></p>
+    </div>
+  </section>
+
+  <!-- 4. COUNTDOWN -->
+  <section class="count">
+    <div class="wrap r">
+      <h2 id="count-title">നിക്കാഹിന് ഇനി</h2>
+      <div id="timer" role="timer" aria-labelledby="count-title">
+        <div><b id="d">0</b><span>ദിവസം</span></div>
+        <div><b id="h">00</b><span>മണിക്കൂർ</span></div>
+        <div><b id="m">00</b><span>മിനിറ്റ്</span></div>
+        <div><b id="s">00</b><span>സെക്കൻഡ്</span></div>
+      </div>
+      <p id="past" hidden>അൽഹംദുലില്ലാഹ്! ഞങ്ങളുടെ സന്തോഷത്തിൽ പങ്കുചേർന്നതിന് ഹൃദയം നിറഞ്ഞ നന്ദി.</p>
+    </div>
+  </section>
+
+  <!-- 5. EVENT DETAILS -->
+  <section class="details">
+    <div class="grid">
+      <div class="r">
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="34" rx="5"/><path d="M5 19h38M15 4v9M33 4v9M14 27h4M22 27h4M30 27h4M14 35h4M22 35h4M30 35h4"/></svg>
+        <h3>2027 ജനുവരി 10</h3>
+        <p>ഞായറാഴ്ച<br>(1448 ശഅബാൻ 2)</p>
+      </div>
+      <div class="r">
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 12v12h9"/></svg>
+        <h3>നിക്കാഹ് 11:00 AM</h3>
+        <p>പ്രാണിയാട് ജുമുഅ മസ്ജിദ്,<br>കൂളിമുട്ടം</p>
+      </div>
+      <div class="r">
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44S9 29 9 19a15 15 0 0 1 30 0c0 10-15 25-15 25z"/><circle cx="24" cy="19" r="5.500"/></svg>
+        <h3>RAK Plaza</h3>
+        <p>പുന്നക്ക ബസാർ</p>
+      </div>
+    </div>
+    <div class="actions r" lang="en">
+      <!-- MAP LINK: replace this href with the exact Google Maps pin for the venue -->
+      <a id="map" class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=RAK%20Plaza%2C%20Punnakka%20Bazar%2C%20Kerala">View Location</a>
+      <a id="cal" class="btn line" href="wedding.ics" download="Nisrin-Mansoor-Nikah.ics">Add to Calendar</a>
+    </div>
+  </section>
+
+  <!-- 6. CLOSING -->
+  <section class="close">
+    <div class="wrap">
+      <p class="ask r">നിക്കാഹിലും തുടർന്നുള്ള വിവാഹ സൽക്കാരത്തിലും പങ്കെടുക്കുവാൻ താങ്കളേയും കുടുംബത്തെയും സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു.</p>
+      <p class="r">സസ്നേഹം</p>
+      <p class="r"><strong>അക്ബർ (late) &amp; നൂർജഹാൻ</strong><br>തട്ടാർക്കുഴി ഹൗസ്, <span class="nb">പി. ഒ. കൂളിമുട്ടം, ആൽ</span></p>
+      <div class="rule r" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21C2 14 2 5 8 4c2.500 0 4 2 4 3.500C12 6 13.500 4 16 4c6 1 6 10-4 17z"/></svg></div>
+      <p class="r">ഉപചാരപൂർവ്വം : മുഹമ്മദ് ബിലാൽ, <span class="nb">സർഫറാസ് &amp; സാമഹ്</span></p>
+      <a id="share" class="btn r" lang="en" target="_blank" rel="noopener" href="https://wa.me/">Share on WhatsApp</a>
+    </div>
+    <img class="rose bl" src="assets/rose-bl.webp" alt="" width="650" height="810" loading="lazy">
+    <img class="rose br" src="assets/rose-br.webp" alt="" width="690" height="720" loading="lazy">
+  </section>
+</main>
+
+<!-- 2. MUSIC -->
+<audio id="music" src="music/music-web.mp3" loop preload="none"></audio>
+<button id="toggle" type="button" lang="en" aria-label="Play music">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
